@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.1.2</version>
+		<version>4.2.0</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>no.nav.pensjon.gateway</groupId>
@@ -14,11 +14,11 @@
 	<description>Gateway som sikrer at man har personlig tilgang til applikasjonen som forsøkes nå</description>
 	<properties>
 		<java.version>21</java.version>
-		<spring-cloud.version>2025.1.4</spring-cloud.version>
-		<netty.version>4.2.19.Final</netty.version>
-		<jackson-bom.version>3.2.4</jackson-bom.version>
-		<jackson-2-bom.version>2.22.4</jackson-2-bom.version>
-		<logback.version>1.6.5</logback.version>
+		<spring-cloud.version>2026.0.0</spring-cloud.version>
+		<netty.version>4.2.21.Final</netty.version>
+		<jackson-bom.version>3.3.0</jackson-bom.version>
+		<jackson-2-bom.version>2.23.0</jackson-2-bom.version>
+		<logback.version>1.6.8</logback.version>
 	</properties>
 	<dependencies>
 		<dependency>
@@ -52,7 +52,7 @@
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-gateway-server-webflux</artifactId>
-			<version>5.0.4</version>
+			<version>5.1.0</version>
 		</dependency>
 
 		<dependency>
