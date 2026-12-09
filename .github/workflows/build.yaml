@@ -26,7 +26,7 @@ jobs:
           cache: "maven"
       - name: "compile and run tests"
         run: "mvn package"
-      - uses: nais/docker-build-push@v0
+      - uses: nais/docker-build-push@v1
         id: docker-push
         with:
           team: pensjon-q1
